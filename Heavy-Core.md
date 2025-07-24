@@ -1,4 +1,11 @@
+# Items
+## Heavy Core Upgrade
+Obtaining: Obtain them from Ominous Vaults in Trial Chambers.
+
 # Tools
+Obtaining:
+Obtain Heavy Core tools by combining Netherite tools with a Heavy Core Upgrade Template and a Heavy Core.
+
 Press 'R' (Configured in Controls) to activate ability
 
 Durability: 2640
